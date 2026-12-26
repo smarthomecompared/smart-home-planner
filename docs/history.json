@@ -4663,8 +4663,8 @@
       "auto_update": 21,
       "install_rank": 920,
       "total_rank": 14452,
-      "stars": 57,
-      "forks": 3,
+      "stars": null,
+      "forks": null,
       "versions": {
         "1.9.0": 45,
         "1.2.0": 1,
