@@ -4687,15 +4687,15 @@
     },
     {
       "date": "2026-12-28",
-      "installations": 47,
+      "installations": 46,
       "auto_update": 21,
-      "install_rank": 922,
-      "total_rank": 14493,
+      "install_rank": 932,
+      "total_rank": 14581,
       "stars": 57,
       "forks": 3,
       "versions": {
-        "1.9.0": 45,
         "1.2.0": 1,
+        "1.9.0": 44,
         "1.6.0": 1
       }
     }
