@@ -4715,15 +4715,15 @@
     },
     {
       "date": "2026-12-30",
-      "installations": 47,
-      "auto_update": 22,
-      "install_rank": 922,
-      "total_rank": 14665,
+      "installations": 46,
+      "auto_update": 23,
+      "install_rank": 938,
+      "total_rank": 14744,
       "stars": 57,
       "forks": 3,
       "versions": {
         "1.2.0": 1,
-        "1.9.0": 45,
+        "1.9.0": 44,
         "1.6.0": 1
       }
     }
