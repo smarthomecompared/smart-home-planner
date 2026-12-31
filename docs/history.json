@@ -4731,14 +4731,13 @@
       "date": "2026-12-31",
       "installations": 46,
       "auto_update": 23,
-      "install_rank": 938,
-      "total_rank": 14744,
-      "stars": 57,
-      "forks": 3,
+      "install_rank": 941,
+      "total_rank": 14826,
+      "stars": null,
+      "forks": null,
       "versions": {
         "1.2.0": 1,
-        "1.9.0": 44,
-        "1.6.0": 1
+        "1.9.0": 45
       }
     }
   ]
