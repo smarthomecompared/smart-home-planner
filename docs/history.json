@@ -4752,6 +4752,19 @@
         "1.2.0": 1,
         "1.9.0": 45
       }
+    },
+    {
+      "date": "2027-01-02",
+      "installations": 46,
+      "auto_update": 23,
+      "install_rank": 942,
+      "total_rank": 14889,
+      "stars": 57,
+      "forks": 3,
+      "versions": {
+        "1.2.0": 1,
+        "1.9.0": 45
+      }
     }
   ]
 }
